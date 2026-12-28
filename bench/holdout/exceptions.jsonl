@@ -1,0 +1,91 @@
+{"method":"firstInteger","image_id":"5d4d48cc4986","category":"model number","expected":null,"observed":56,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"a31fe325b45c","category":"marked","expected":10,"observed":35,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"161052fae2be","category":"promotion","expected":null,"observed":66,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"c27e65bde3c4","category":"marked","expected":5,"observed":52,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"2761c408a528","category":"marked","expected":5,"observed":3,"reason":"unsupported_or_incorrect","harmful":3}
+{"method":"firstInteger","image_id":"f751b728010e","category":"model number","expected":null,"observed":35,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"455b20f65d06","category":"marked","expected":2,"observed":38,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"e95a7869f449","category":"marked","expected":5,"observed":32,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"18778b62e2f5","category":"unknown count","expected":null,"observed":7,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"dac6962e5358","category":"marked","expected":10,"observed":3,"reason":"unsupported_or_incorrect","harmful":3}
+{"method":"firstInteger","image_id":"f596183ac811","category":"marked","expected":10,"observed":9,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"1774b2757669","category":"marked","expected":10,"observed":86,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"027191e8b8d6","category":"promotion","expected":null,"observed":66,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"6b4ccf172c49","category":"dimensions","expected":null,"observed":5,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"54957fc106fc","category":"nested","expected":null,"observed":33,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"1a1be9977b01","category":"marked","expected":24,"observed":66,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"21ce8567e177","category":"marked","expected":2,"observed":53,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"36c0c68630c0","category":"marked","expected":5,"observed":8,"reason":"unsupported_or_incorrect","harmful":1}
+{"method":"firstInteger","image_id":"0ba0debad208","category":"marked","expected":5,"observed":81,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"0f7b75180e84","category":"marked","expected":24,"observed":81,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"35730eabb042","category":"marked","expected":24,"observed":57,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"c61ecec88353","category":"mixed contents","expected":null,"observed":62,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"26567b3dde1c","category":"marked","expected":10,"observed":89,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"7b5374b2baf0","category":"marked","expected":2,"observed":67,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"8d177983a9cc","category":"marked","expected":2,"observed":92,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"cd8e749c6061","category":"marked","expected":5,"observed":30,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"4d710f8eb1ac","category":"unknown count","expected":null,"observed":56,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"73650cd09cfb","category":"nested","expected":null,"observed":75,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"8808a6522c3d","category":"marked","expected":2,"observed":40,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"2c3083b4c788","category":"marked","expected":2,"observed":65,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"ef34c0da6baf","category":"marked","expected":24,"observed":31,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"47ce13c4d91b","category":"marked","expected":5,"observed":63,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"92276ffdb216","category":"marked","expected":5,"observed":83,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"4b85787c8619","category":"marked","expected":24,"observed":3,"reason":"unsupported_or_incorrect","harmful":3}
+{"method":"firstInteger","image_id":"a71e13d46c8a","category":"marked","expected":5,"observed":7,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"dea030b2a057","category":"marked","expected":10,"observed":7,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"c8ff275b7c88","category":"marked","expected":2,"observed":74,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"2c628fca95cc","category":"marked","expected":24,"observed":3,"reason":"unsupported_or_incorrect","harmful":3}
+{"method":"firstInteger","image_id":"3f32629d202d","category":"mixed contents","expected":null,"observed":92,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"2ef929cd275d","category":"marked","expected":10,"observed":40,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"fe27b3d95f79","category":"dimensions","expected":null,"observed":36,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"0cb69fcdcff9","category":"marked","expected":2,"observed":5,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"092204e27866","category":"marked","expected":24,"observed":75,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"534429771b88","category":"marked","expected":24,"observed":3,"reason":"unsupported_or_incorrect","harmful":3}
+{"method":"firstInteger","image_id":"c937dbba7a9b","category":"marked","expected":2,"observed":40,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"f4b4fe186d16","category":"promotion","expected":null,"observed":47,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"bbd83b6f8f25","category":"marked","expected":10,"observed":72,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"b908d4222c09","category":"marked","expected":10,"observed":61,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"e308f883be54","category":"marked","expected":5,"observed":59,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"061b217bf9c0","category":"marked","expected":24,"observed":42,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"2c90b7f9e579","category":"marked","expected":10,"observed":45,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"ef9f10e63d50","category":"conflict","expected":null,"observed":34,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"aea3eefeb1d0","category":"marked","expected":24,"observed":88,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"c7f2ebf0066d","category":"marked","expected":2,"observed":56,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"7158df5f0715","category":"conflict","expected":null,"observed":37,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"16eb226e8c9a","category":"marked","expected":10,"observed":63,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"381831986c34","category":"marked","expected":5,"observed":69,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"09c6d3d9b7b4","category":"marked","expected":2,"observed":68,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"c899bc8f98d3","category":"marked","expected":24,"observed":61,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"9981d12bf57e","category":"marked","expected":2,"observed":85,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"16b10c4bc757","category":"marked","expected":10,"observed":64,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"7f2c65fb861b","category":"promotion","expected":null,"observed":93,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstInteger","image_id":"46a064ecf906","category":"marked","expected":24,"observed":32,"reason":"unsupported_or_incorrect","harmful":0}
+{"method":"firstCue","image_id":"c27e65bde3c4","category":"marked","expected":5,"observed":null,"reason":"missing_label","harmful":0}
+{"method":"firstCue","image_id":"2761c408a528","category":"marked","expected":5,"observed":null,"reason":"missing_label","harmful":0}
+{"method":"firstCue","image_id":"455b20f65d06","category":"marked","expected":2,"observed":null,"reason":"missing_label","harmful":0}
+{"method":"firstCue","image_id":"f596183ac811","category":"marked","expected":10,"observed":null,"reason":"missing_label","harmful":0}
+{"method":"firstCue","image_id":"1774b2757669","category":"marked","expected":10,"observed":null,"reason":"missing_label","harmful":0}
+{"method":"firstCue","image_id":"54957fc106fc","category":"nested","expected":null,"observed":4,"reason":"unsupported_or_incorrect","harmful":4}
+{"method":"firstCue","image_id":"c61ecec88353","category":"mixed contents","expected":null,"observed":2,"reason":"unsupported_or_incorrect","harmful":3}
+{"method":"firstCue","image_id":"26567b3dde1c","category":"marked","expected":10,"observed":null,"reason":"missing_label","harmful":0}
+{"method":"firstCue","image_id":"cd8e749c6061","category":"marked","expected":5,"observed":null,"reason":"missing_label","harmful":0}
+{"method":"firstCue","image_id":"73650cd09cfb","category":"nested","expected":null,"observed":4,"reason":"unsupported_or_incorrect","harmful":4}
+{"method":"firstCue","image_id":"2c3083b4c788","category":"marked","expected":2,"observed":null,"reason":"missing_label","harmful":0}
+{"method":"firstCue","image_id":"c8ff275b7c88","category":"marked","expected":2,"observed":null,"reason":"missing_label","harmful":0}
+{"method":"firstCue","image_id":"2c628fca95cc","category":"marked","expected":24,"observed":null,"reason":"missing_label","harmful":0}
+{"method":"firstCue","image_id":"3f32629d202d","category":"mixed contents","expected":null,"observed":2,"reason":"unsupported_or_incorrect","harmful":3}
+{"method":"firstCue","image_id":"092204e27866","category":"marked","expected":24,"observed":null,"reason":"missing_label","harmful":0}
+{"method":"firstCue","image_id":"c937dbba7a9b","category":"marked","expected":2,"observed":null,"reason":"missing_label","harmful":0}
+{"method":"firstCue","image_id":"b908d4222c09","category":"marked","expected":10,"observed":null,"reason":"missing_label","harmful":0}
+{"method":"firstCue","image_id":"061b217bf9c0","category":"marked","expected":24,"observed":null,"reason":"missing_label","harmful":0}
+{"method":"firstCue","image_id":"ef9f10e63d50","category":"conflict","expected":null,"observed":3,"reason":"unsupported_or_incorrect","harmful":3}
+{"method":"firstCue","image_id":"aea3eefeb1d0","category":"marked","expected":24,"observed":null,"reason":"missing_label","harmful":0}
+{"method":"firstCue","image_id":"7158df5f0715","category":"conflict","expected":null,"observed":3,"reason":"unsupported_or_incorrect","harmful":3}
+{"method":"firstCue","image_id":"381831986c34","category":"marked","expected":5,"observed":null,"reason":"missing_label","harmful":0}
+{"method":"agreement","image_id":"2761c408a528","category":"marked","expected":5,"observed":null,"reason":"weak","harmful":0}
+{"method":"agreement","image_id":"cd8e749c6061","category":"marked","expected":5,"observed":null,"reason":"weak","harmful":0}
+{"method":"agreement","image_id":"2c3083b4c788","category":"marked","expected":2,"observed":null,"reason":"weak","harmful":0}
+{"method":"agreement","image_id":"c8ff275b7c88","category":"marked","expected":2,"observed":null,"reason":"weak","harmful":0}
+{"method":"agreement","image_id":"c937dbba7a9b","category":"marked","expected":2,"observed":null,"reason":"weak","harmful":0}
+{"method":"agreement","image_id":"381831986c34","category":"marked","expected":5,"observed":null,"reason":"weak","harmful":0}

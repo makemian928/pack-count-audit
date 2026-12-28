@@ -1,0 +1,22 @@
+{
+  "name": "pack-count-audit",
+  "description": "Reproducible packaging evidence checks for merchant-made multipacks",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "start": "node scripts/serve.mjs",
+    "demo": "node scripts/demo.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "@tesseract.js-data/eng": "1.0.0",
+    "pngjs": "7.0.0",
+    "tesseract.js": "6.0.1",
+    "tesseract.js-core": "6.1.2"
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+__pycache__/
+*.log
+*.traineddata
+.env*
+bench/dev/ocr.jsonl
+bench/dev/combined.jsonl
+bench/dev/adaptive.jsonl
+local/
+out/

@@ -1,0 +1,83 @@
+{
+  "split": "dev",
+  "hashes": {
+    "truth": "ea7b75c8e73ba20f94e4baf0623473a8058cfcf1e1b87018bf9dbe3b8dbdde62",
+    "readings": "8331b66fc0e95f776715e1db53996dab11af31b6b78798c52f502fc19b2665c1"
+  },
+  "firstInteger": {
+    "images": {
+      "correct_read": 0,
+      "missed_read": 0,
+      "wrong_read": 48,
+      "safe_review": 0,
+      "unsupported_read": 16
+    },
+    "rows": {
+      "correct": 0,
+      "harmful": 10,
+      "missed": 189,
+      "safe_review": 185
+    },
+    "answerable": 192,
+    "automated_on_answerable": 3,
+    "coverage": 0.015625,
+    "harmful_images": 5,
+    "review_reasons": {},
+    "harmful_by_scenario": {
+      "remainder": 3,
+      "correct": 2,
+      "pieces-as-packs": 2,
+      "omitted": 2,
+      "single": 1
+    }
+  },
+  "firstCue": {
+    "images": {
+      "correct_read": 16,
+      "missed_read": 32,
+      "wrong_read": 0,
+      "safe_review": 13,
+      "unsupported_read": 3
+    },
+    "rows": {
+      "correct": 64,
+      "harmful": 0,
+      "missed": 128,
+      "safe_review": 192
+    },
+    "answerable": 192,
+    "automated_on_answerable": 64,
+    "coverage": 0.3333333333333333,
+    "harmful_images": 0,
+    "review_reasons": {
+      "missing_label": 45
+    },
+    "harmful_by_scenario": {}
+  },
+  "agreement": {
+    "images": {
+      "correct_read": 44,
+      "missed_read": 4,
+      "wrong_read": 0,
+      "safe_review": 16,
+      "unsupported_read": 0
+    },
+    "rows": {
+      "correct": 176,
+      "harmful": 0,
+      "missed": 16,
+      "safe_review": 192
+    },
+    "answerable": 192,
+    "automated_on_answerable": 176,
+    "coverage": 0.9166666666666666,
+    "harmful_images": 0,
+    "review_reasons": {
+      "weak": 4,
+      "missing_label": 6,
+      "compound": 6,
+      "conflict": 4
+    },
+    "harmful_by_scenario": {}
+  }
+}

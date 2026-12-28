@@ -1,0 +1,7 @@
+"sku","grouping","offer_units","multipack","label_count","visible_words","decision","proposed_multipack","reason"
+"ST-04","retailer","12","12","4","PACK OF 4","change","3","wrong_count"
+"AR-08","manufacturer","8","8","8","PACK OF 8","omit","","omit_field"
+"FO-05","retailer","16","3","5","5 PENCILS","review","","uneven"
+"FL-24","retailer","48","2","24","PACK OF 24","match","2","agrees"
+"FO-03","retailer","24","3","","","review","","conflict"
+"AR-10","mixed","12","3","","","review","","mixed"

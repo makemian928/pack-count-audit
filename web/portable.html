@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Pack Count Audit · Six sample offers</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#153e34;background:#f4f5ef;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1040px;width:93%;margin:4vh auto}header,.top,nav,.fields,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}header{border-bottom:1px solid #ccd8ce;padding-bottom:19px;font-size:20px;font-weight:720;letter-spacing:-.6px}.icon{background:#104d41;color:#efffc4;border-radius:8px;padding:6px 10px;font:700 15px monospace;letter-spacing:1px;margin-right:8px}.key{font:600 11px/1.55 ui-monospace,monospace;color:#4c685e;letter-spacing:1.1px;text-transform:uppercase}.top{margin:28px 0 16px;gap:10px;flex-wrap:wrap}h1{margin:0;font-size:32px;letter-spacing:-1px;line-height:1.16}nav{gap:5px;flex-wrap:wrap;justify-content:start}button,input,select{border:1px solid #c3d1c8;background:white;padding:10px;font:inherit;border-radius:8px;color:#153e34}button{cursor:pointer;font-size:13px;font-weight:620}button:hover{background:#edfae0}button[aria-pressed=true]{background:#124e42;color:white;border-color:#124e42}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #409679;outline-offset:2px}
+.card{background:#fff;border:1px solid #dae2db;border-radius:18px;padding:24px;display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,1fr);gap:30px}
+figure{margin:0;display:grid;align-content:center;gap:15px;padding:26px;background:radial-gradient(#234b371f .7px,transparent .7px) 0 0/12px 12px,#f3f4ef;border-radius:12px}
+img{width:100%;display:block;box-shadow:0 9px 18px #153e3414;border-radius:5px}figcaption{font-size:14px;color:#456457;text-align:center}
+section{align-self:center}label{display:block;font-size:13px;font-weight:550;color:#405f55}select,input{margin-top:6px;display:block;width:100%;font-size:15px;font-weight:450}.fields label{flex:1;min-width:0}.fields{margin:14px 0}article{padding:20px;border-radius:12px;background:#e8f6eb;min-height:183px}article.change{background:#fff0e6}article.review{background:#faf1d9}article.change .key{color:#a34017}article.review .key{color:#7d5b0e}h2{font-size:23px;line-height:1.25;letter-spacing:-.5px;margin:6px 0 9px;overflow-wrap:anywhere}p{margin:0;color:#43584e;font-size:15px}#math{font:600 14px/1.5 ui-monospace,monospace;color:#174a39;overflow-wrap:anywhere}#math:not(:empty){margin-top:14px;border-top:1px solid #26463224;padding-top:12px}
+footer{margin:14px 1px;color:#526b5e;font-size:13px}.help{margin-top:20px;max-width:810px;line-height:1.55}b{color:#103c31}footer button{flex-shrink:0}
+@media(max-width:760px){.card{grid-template-columns:1fr;gap:18px;padding:16px}figure{padding:17px}img{max-width:360px;margin:auto}main{margin-top:18px}.top{margin-top:20px}h1{font-size:26px}nav{gap:4px}nav button{padding:8px 9px;font-size:12px}.key{font-size:10px}header{font-size:17px}.icon{padding:5px;letter-spacing:0}.card article{min-height:0}footer{align-items:start}.top nav{margin-top:3px}}
+</style></head>
+<body>
+<main>
+<header><div><span class="icon" aria-hidden="true">∕∕∕</span>Pack Count Audit</div><span class="key">Offline sample</span></header>
+<div class="top"><h1>How many packs?</h1><nav aria-label="Select a sample offer"></nav></div>
+<div class="card">
+<figure><img alt="Current synthetic package" id="picture"><figcaption id="quote"></figcaption></figure>
+<section>
+<label>Who grouped these items?
+<select id="grouping"><option value="retailer">Retailer · identical packs</option><option value="manufacturer">Manufacturer · one original pack</option><option value="mixed">Mixed items</option><option value="unknown">Unknown</option></select></label>
+<div class="fields">
+<label>Pieces in offer<input type="text" id="offer_units" maxlength="9" inputmode="numeric"></label>
+<label>Multipack field<input type="text" id="multipack" maxlength="9" inputmode="numeric" placeholder="Blank"></label>
+</div>
+<article aria-live="polite" id="panel"><div id="status" class="key"></div><h2 id="verdict"></h2><p id="reason"></p><div id="math"></div></article>
+</section></div>
+<footer><span>Synthetic packaging · Previously recorded OCR · No uploads or store edits</span><button id="reset">Reset offer</button></footer>
+<p class="help"><b>Try ST-04.</b> A shop combines three original boxes of four pens. Enter 12 pieces and compare the suggestion with the current field. Then try 13 pieces. The label alone can no longer justify a whole number of packs.</p>
+<p class="help">For your own labels and spreadsheets, use the local edition in the repository. This sample replays six saved readings and recalculates each decision in the browser.</p>
+</main>
+<script>
+"use strict";
+/*RULES*/
+const samples=/*DATA*/[];
+const images=/*IMAGES*/[];
+const el=id=>document.getElementById(id);
+const inputs=["grouping","offer_units","multipack"];
+let active=0;
+function update(){
+  const row=Object.fromEntries(inputs.map(id=>[id,el(id).value]));
+  const e=samples[active].evidence;
+  const d=audit(row,e);
+  el("panel").className=d.status;
+  el("status").textContent={review:"Manual review",match:"Match",change:"Suggested edit"}[d.status];
+  el("verdict").textContent=d.status==="review"?"Check this offer":
+    d.status==="match"?(d.expected===""?"Keep the field blank":"Keep multipack at "+d.expected):
+    d.expected===""?"Remove the multipack field":row.multipack.trim()?"Change multipack from "+row.multipack.trim()+" to "+d.expected:"Set multipack to "+d.expected;
+  el("reason").textContent=reasons[d.reason];
+  const n=Number(row.offer_units)/e.count;
+  el("math").textContent=d.status==="review"?"":Number(row.offer_units)+" pieces ÷ "+e.count+" per pack = "+n+(n===1?" pack":" packs");
+}
+function show(i){
+  active=i;
+  const row=samples[i];
+  for(const field of inputs)el(field).value=row[field];
+  el("picture").src=images[i];
+  el("picture").alt="Synthetic package for "+row.sku;
+  el("quote").textContent=row.evidence.quote?"Recorded label text · “"+row.evidence.quote+"”":"No reliable single count";
+  document.querySelectorAll("nav button").forEach((b,j)=>b.setAttribute("aria-pressed",String(i===j)));
+  update();
+}
+samples.forEach((row,i)=>{
+  const button=document.createElement("button");
+  button.textContent=row.sku;
+  button.onclick=()=>show(i);
+  document.querySelector("nav").append(button);
+});
+for(const field of inputs)el(field).oninput=update;
+el("reset").onclick=()=>show(active);
+show(0);
+</script>
+</body></html>
